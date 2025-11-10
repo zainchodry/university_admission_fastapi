@@ -1,0 +1,110 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.env/
+env/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.pyd
+*.dll
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# =========================
+# FastAPI / Tortoise ORM
+# =========================
+# SQLite database
+db.sqlite3
+
+# Aerich migration files (optional)
+migrations/
+aerich.ini
+
+# Tortoise ORM cache files
+*.db-journal
+
+# =========================
+# Environment variables & settings
+# =========================
+*.env
+.env.*
+config.json
+settings.json
+
+# =========================
+# Logs & Debug
+# =========================
+*.log
+logs/
+debug.log
+.DS_Store
+
+# =========================
+# IDE & Editor Files
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# =========================
+# Tests & Reports
+# =========================
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+.pytest_cache/
+.coverage
+.coverage.*
+nosetests.xml
+test-output/
+junit*.xml
+
+# =========================
+# System Files
+# =========================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# Docker / Deployment
+# =========================
+docker-compose.override.yml
+.env.local
+.env.development
+.env.production
+__pycache__/
